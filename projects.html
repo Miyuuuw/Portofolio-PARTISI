@@ -1,46 +1,43 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects &amp; Karya | SITI AISYAH - Mahasiswa SI UNTAN</title>
-  <meta name="description" content="Koleksi studi kasus UI/UX Research, analisis proses bisnis sistem informasi, dan prototipe digital oleh Siti Aisyah, mahasiswa Sistem Informasi Universitas Tanjungpura (UNTAN).">
+  <title>Proyek &amp; Studi Kasus | SITI AISYAH - Mahasiswa SI UNTAN</title>
+  <meta name="description"
+    content="Koleksi studi kasus UI/UX Research, analisis proses bisnis sistem informasi, dan prototipe digital oleh Siti Aisyah, mahasiswa Sistem Informasi Universitas Tanjungpura (UNTAN).">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <!-- Site Header -->
   <header class="site-header">
     <div class="container header-container">
       <a href="index.html" class="brand-logo" aria-label="Beranda Portofolio">
-        <svg class="logo-icon" viewBox="0 0 100 100">
-          <circle cx="50" cy="50" r="42" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="4"/>
-          <g transform="translate(50,50)">
-            <ellipse cx="0" cy="-22" rx="11" ry="16" fill="#7DD3FC" />
-            <ellipse cx="21" cy="-7" rx="11" ry="16" fill="#7DD3FC" transform="rotate(72 21 -7)" />
-            <ellipse cx="13" cy="18" rx="11" ry="16" fill="#7DD3FC" transform="rotate(144 13 18)" />
-            <ellipse cx="-13" cy="18" rx="11" ry="16" fill="#7DD3FC" transform="rotate(216 -13 18)" />
-            <ellipse cx="-21" cy="-7" rx="11" ry="16" fill="#7DD3FC" transform="rotate(288 -21 -7)" />
-            <circle cx="0" cy="0" r="11" fill="#FFFFFF"/>
-            <circle cx="0" cy="0" r="4" fill="#0284C7"/>
-          </g>
-        </svg>
-        <span>SITI <span class="highlight">AISYAH</span></span>
+        <div class="logo-star-wrapper">
+          <svg class="four-star-icon" viewBox="0 0 24 24">
+            <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
+          </svg>
+        </div>
+        <span>SITI <span class="brand-highlight">AISYAH</span></span>
       </a>
 
       <nav class="nav-menu" id="navMenu">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="projects.html" class="nav-link active">Projects</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="about.html" class="nav-link">About Me</a>
+        <a href="projects.html" class="nav-link active">Proyek</a>
+        <a href="blog.html" class="nav-link">Catatan PARTISI</a>
+        <a href="contact.html" class="nav-link">Kontak</a>
       </nav>
 
       <div class="header-cta">
-        <a href="contact.html" class="btn-header-cta">
-          <span>Let's Create</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <path d="M5 12h14M12 5l7 7-7 7"/>
+        <a href="contact.html" class="header-cta-btn">
+          <svg class="four-star-icon" style="width: 14px; height: 14px;" viewBox="0 0 24 24">
+            <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
           </svg>
+          <span>Let's Connect</span>
         </a>
       </div>
 
@@ -52,18 +49,22 @@
     </div>
   </header>
 
-  <!-- Page Header -->
   <main>
-    <section class="page-header-section">
+    <!-- Page Hero Header -->
+    <section class="page-hero">
       <div class="container">
-        <div class="page-header-pill">
-          <span>✿ Academic &amp; Research Portfolio</span>
+        <div class="star-badge" style="margin-bottom: 16px;">
+          <svg class="four-star-icon" viewBox="0 0 24 24">
+            <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
+          </svg>
+          <span>Portofolio Riset &amp; Desain</span>
+          <svg class="four-star-icon" viewBox="0 0 24 24">
+            <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
+          </svg>
         </div>
-        <h1 class="page-header-title">
-          CURATED WORKS &amp; <span class="script-accent">Research</span>
-        </h1>
-        <p class="page-header-subtitle">
-          Koleksi studi kasus nyata, riset respon pengguna (UI/UX Research), analisis proses bisnis sistem informasi, dan pemodelan solusi digital oleh Siti Aisyah di Universitas Tanjungpura.
+        <h1 class="page-hero-title">Karya &amp; Proyek Riset</h1>
+        <p class="page-hero-subtitle">
+          Dokumentasi studi kasus nyata mahasiswa Sistem Informasi UNTAN: mengevaluasi kenyamanan pengguna, mengurai kendala antarmuka, dan memodelkan sistem informasi yang efisien.
         </p>
 
         <!-- Category Filter Tabs -->
@@ -78,255 +79,219 @@
     </section>
 
     <!-- Projects Grid Container -->
-    <section class="container">
-      <div class="projects-page-grid" id="projectsGrid">
-        
-        <!-- Project 1: Mobile UI/UX Research -->
-        <div class="project-item-card" data-category="uiux" data-project-id="campus-habit">
-          <div class="project-thumb-container">
-            <img src="assets/images/project-mobile.jpg" alt="UNTAN Portal Usability Study">
-            <span class="project-category-overlay">UI/UX Research</span>
-          </div>
-          <div class="project-body">
-            <h3>UNTAN PORTAL STUDY</h3>
-            <p>
-              Evaluasi pengalaman pengguna mahasiswa baru dalam mengakses jadwal kuliah dan informasi akademik. Mendiagnosis kendala navigasi dan merumuskan rekomendasi antarmuka yang lebih ringkas.
-            </p>
-            <div class="project-tech-tags">
-              <span class="tech-tag">Draw.io</span>
-              <span class="tech-tag">Usability Testing</span>
-              <span class="tech-tag">In-depth Interview</span>
-            </div>
-            <div class="project-card-footer">
-              <span class="project-btn-details">Detail Studi Kasus →</span>
-              <span class="btn-circle" style="width: 32px; height: 32px; font-size: 0.8rem;">↗</span>
-            </div>
-          </div>
-        </div>
+    <section class="section-wrapper bg-subtle">
+      <div class="container">
+        <div class="featured-work-grid" id="projectsGrid">
 
-        <!-- Project 2: Web System Dashboard -->
-        <div class="project-item-card" data-category="systems" data-project-id="campus-hub">
-          <div class="project-thumb-container">
-            <img src="assets/images/project-system.jpg" alt="SIM-Bisnis UMKM Pontianak">
-            <span class="project-category-overlay">Sistem Informasi Bisnis</span>
-          </div>
-          <div class="project-body">
-            <h3>SIM-BISNIS UMKM</h3>
-            <p>
-              Analisis proses bisnis inventaris dan pencatatan kas untuk optimasi efisiensi operasional pelaku usaha lokal di Pontianak, Kalimantan Barat.
-            </p>
-            <div class="project-tech-tags">
-              <span class="tech-tag">BPMN 2.0</span>
-              <span class="tech-tag">Business Analysis</span>
-              <span class="tech-tag">ERD Database</span>
+          <!-- Project 1: UNTAN Portal Study -->
+          <div class="arch-project-card" data-category="uiux" data-project-id="campus-habit">
+            <div class="arch-card-media">
+              <span class="arch-card-badge">UI/UX Research</span>
+              <img src="assets/images/project-mobile.jpg" alt="UNTAN Portal Study">
             </div>
-            <div class="project-card-footer">
-              <span class="project-btn-details">Detail Studi Kasus →</span>
-              <span class="btn-circle" style="width: 32px; height: 32px; font-size: 0.8rem;">↗</span>
+            <div class="arch-card-content">
+              <h3 class="arch-card-title">UNTAN PORTAL STUDY</h3>
+              <p class="arch-card-category">Student Journey &amp; Usability</p>
+              <p class="arch-card-desc">
+                Evaluasi pengalaman mahasiswa baru saat mengakses jadwal perkuliahan dan informasi akademik kampus. Mendiagnosis friksi navigasi dan merumuskan rekomendasi antarmuka yang lebih ringkas.
+              </p>
+              <div class="arch-card-footer">
+                <span>Detail Studi Kasus</span>
+                <span class="arrow-circle">↗</span>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Project 3: Strategic Resource & Habit Planner -->
-        <div class="project-item-card" data-category="brand" data-project-id="nemo-botanics">
-          <div class="project-thumb-container">
-            <img src="assets/images/project-brand.jpg" alt="Resource Allocator &amp; Habit Planner">
-            <span class="project-category-overlay">Strategic &amp; Habit</span>
-          </div>
-          <div class="project-body">
-            <h3>RESOURCE ALLOCATOR</h3>
-            <p>
-              Konsep antarmuka perencana prioritas dan kalkulator alokasi sumber daya jangka panjang dengan pendekatan calm design yang rapi dan terukur.
-            </p>
-            <div class="project-tech-tags">
-              <span class="tech-tag">UI/UX Design</span>
-              <span class="tech-tag">Wireframing</span>
-              <span class="tech-tag">Resource Forecasting</span>
+          <!-- Project 2: SIM-Bisnis UMKM -->
+          <div class="arch-project-card" data-category="systems" data-project-id="campus-hub">
+            <div class="arch-card-media">
+              <span class="arch-card-badge">Sistem Informasi Bisnis</span>
+              <img src="assets/images/project-system.jpg" alt="SIM-Bisnis UMKM">
             </div>
-            <div class="project-card-footer">
-              <span class="project-btn-details">Detail Studi Kasus →</span>
-              <span class="btn-circle" style="width: 32px; height: 32px; font-size: 0.8rem;">↗</span>
+            <div class="arch-card-content">
+              <h3 class="arch-card-title">SIM-BISNIS UMKM</h3>
+              <p class="arch-card-category">Analisis Proses &amp; Inventaris</p>
+              <p class="arch-card-desc">
+                Analisis proses bisnis inventaris dan pencatatan kas untuk optimasi efisiensi operasional pelaku usaha lokal di Pontianak, Kalimantan Barat menggunakan BPMN 2.0.
+              </p>
+              <div class="arch-card-footer">
+                <span>Detail Studi Kasus</span>
+                <span class="arrow-circle">↗</span>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Project 4: Web Editorial & Campus Hub -->
-        <div class="project-item-card" data-category="web" data-project-id="aurora-creative">
-          <div class="project-thumb-container">
-            <img src="assets/images/project-web.jpg" alt="UNTAN Campus Hub Dashboard">
-            <span class="project-category-overlay">Antarmuka Digital</span>
-          </div>
-          <div class="project-body">
-            <h3>UNTAN CAMPUS HUB</h3>
-            <p>
-              Prototipe web dashboard monitoring ketersediaan fasilitas ruang kuliah dan reservasi laboratorium berbasis data respon kenyamanan mahasiswa.
-            </p>
-            <div class="project-tech-tags">
-              <span class="tech-tag">HTML5 / CSS3</span>
-              <span class="tech-tag">Responsive Layout</span>
-              <span class="tech-tag">JavaScript</span>
+          <!-- Project 3: Resource Allocator -->
+          <div class="arch-project-card" data-category="brand" data-project-id="nemo-botanics">
+            <div class="arch-card-media">
+              <span class="arch-card-badge">Strategic &amp; Habit</span>
+              <img src="assets/images/project-brand.jpg" alt="Resource Allocator">
             </div>
-            <div class="project-card-footer">
-              <span class="project-btn-details">Detail Studi Kasus →</span>
-              <span class="btn-circle" style="width: 32px; height: 32px; font-size: 0.8rem;">↗</span>
+            <div class="arch-card-content">
+              <h3 class="arch-card-title">RESOURCE ALLOCATOR</h3>
+              <p class="arch-card-category">Milestone &amp; Habit Planner</p>
+              <p class="arch-card-desc">
+                Konsep antarmuka perencana prioritas dan kalkulator alokasi sumber daya berjangka dengan filosofi visual calm technology untuk meminimalkan beban kognitif.
+              </p>
+              <div class="arch-card-footer">
+                <span>Detail Studi Kasus</span>
+                <span class="arrow-circle">↗</span>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Project 5: Information Systems Blueprint -->
-        <div class="project-item-card" data-category="uiux" data-project-id="library-rfid">
-          <div class="project-thumb-container">
-            <img src="assets/images/project-system.jpg" alt="Digital Library Journey Redesign">
-            <span class="project-category-overlay">UI/UX Research</span>
-          </div>
-          <div class="project-body">
-            <h3>DIGITAL LIBRARY JOURNEY</h3>
-            <p>
-              Pemetaan perjalanan pengguna (user journey) saat menelusuri literatur digital kampus untuk memangkas langkah pencarian buku dan meningkatkan kenyamanan membaca.
-            </p>
-            <div class="project-tech-tags">
-              <span class="tech-tag">User Journey</span>
-              <span class="tech-tag">Problem Discovery</span>
-              <span class="tech-tag">Canva</span>
+          <!-- Project 4: UNTAN Campus Hub -->
+          <div class="arch-project-card" data-category="web" data-project-id="aurora-creative">
+            <div class="arch-card-media">
+              <span class="arch-card-badge">Antarmuka Digital</span>
+              <img src="assets/images/project-web.jpg" alt="UNTAN Campus Hub Dashboard">
             </div>
-            <div class="project-card-footer">
-              <span class="project-btn-details">Detail Studi Kasus →</span>
-              <span class="btn-circle" style="width: 32px; height: 32px; font-size: 0.8rem;">↗</span>
+            <div class="arch-card-content">
+              <h3 class="arch-card-title">UNTAN CAMPUS HUB</h3>
+              <p class="arch-card-category">Monitoring Fasilitas Perkuliahan</p>
+              <p class="arch-card-desc">
+                Prototipe dashboard web responsif untuk memantau ketersediaan ruang perkuliahan, laboratorium komputer, dan jadwal reservasi fasilitas kampus secara transparan.
+              </p>
+              <div class="arch-card-footer">
+                <span>Detail Studi Kasus</span>
+                <span class="arrow-circle">↗</span>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- Project 6: Student Experience & Insight Circle -->
-        <div class="project-item-card" data-category="systems" data-project-id="student-association">
-          <div class="project-thumb-container">
-            <img src="assets/images/project-web.jpg" alt="Student Insight &amp; Campus Satisfaction Study">
-            <span class="project-category-overlay">Sistem Informasi &amp; UX</span>
-          </div>
-          <div class="project-body">
-            <h3>STUDENT INSIGHT STUDY</h3>
-            <p>
-              Studi riset independen bersama kelompok kecil (3–5 mahasiswa) untuk menganalisis kepuasan dan hambatan mahasiswa seputar ekosistem perkuliahan (LMS, fasilitas belajar, dan interaksi sosial).
-            </p>
-            <div class="project-tech-tags">
-              <span class="tech-tag">User Research</span>
-              <span class="tech-tag">Draw.io</span>
-              <span class="tech-tag">Problem Discovery</span>
+          <!-- Project 5: Digital Library Journey -->
+          <div class="arch-project-card" data-category="uiux" data-project-id="library-rfid">
+            <div class="arch-card-media">
+              <span class="arch-card-badge">UI/UX Research</span>
+              <img src="assets/images/project-system.jpg" alt="Digital Library Journey">
             </div>
-            <div class="project-card-footer">
-              <span class="project-btn-details">Detail Studi Kasus →</span>
-              <span class="btn-circle" style="width: 32px; height: 32px; font-size: 0.8rem;">↗</span>
+            <div class="arch-card-content">
+              <h3 class="arch-card-title">DIGITAL LIBRARY JOURNEY</h3>
+              <p class="arch-card-category">Optimalisasi Pencarian Literatur</p>
+              <p class="arch-card-desc">
+                Pemetaan perjalanan pengguna (user journey map) saat mencari literatur digital kampus untuk memangkas langkah pencarian buku dan meningkatkan kenyamanan membaca.
+              </p>
+              <div class="arch-card-footer">
+                <span>Detail Studi Kasus</span>
+                <span class="arrow-circle">↗</span>
+              </div>
             </div>
           </div>
-        </div>
 
-      </div>
-    </section>
-
-    <!-- Featured Academic Capstone Callout -->
-    <section class="container" style="margin-bottom: 80px;">
-      <div class="bio-card-wrapper" style="background: linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);">
-        <div class="bio-workspace-frame">
-          <img src="assets/images/workspace.jpg" alt="Meja Kerja &amp; Perencanaan Riset Siti Aisyah">
-          <div class="bio-workspace-tag">
-            <span>✿ Coursework &amp; Research In Progress</span>
+          <!-- Project 6: Student Insight Circle -->
+          <div class="arch-project-card" data-category="systems" data-project-id="student-association">
+            <div class="arch-card-media">
+              <span class="arch-card-badge">Sistem Informasi Bisnis</span>
+              <img src="assets/images/project-brand1.jpg" alt="Student Insight Circle">
+            </div>
+            <div class="arch-card-content">
+              <h3 class="arch-card-title">STUDENT INSIGHT CIRCLE</h3>
+              <p class="arch-card-category">Evaluasi Kepuasan Portal LMS</p>
+              <p class="arch-card-desc">
+                Inisiatif riset independen bersama rekan mahasiswa Sistem Informasi untuk menganalisis efektivitas sistem pembelajaran daring (LMS) dan merumuskan saran perbaikan.
+              </p>
+              <div class="arch-card-footer">
+                <span>Detail Studi Kasus</span>
+                <span class="arrow-circle">↗</span>
+              </div>
+            </div>
           </div>
-        </div>
-        <div class="bio-content-col">
-          <span class="pill-badge">NEXT MILESTONE</span>
-          <h2 class="bio-headline" style="margin-top: 10px;">RISET PENGALAMAN PENGGUNA &amp; EFISIENSI SISTEM BISNIS</h2>
-          <p class="bio-text">
-            Sedang mendalami integrasi metode UI/UX Research kualitatif dengan analisis proses bisnis untuk menghasilkan rancangan sistem informasi yang benar-benar menyelesaikan masalah operasional di dunia nyata. Terbuka untuk diskusi proyek dan kolaborasi akademik.
-          </p>
-          <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-            <a href="contact.html" class="btn-primary">
-              <span>Ajak Diskusi Ide</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </a>
-            <a href="about.html" class="btn-secondary">
-              <span>Lihat Riwayat Studi</span>
-            </a>
+
+        <div style="text-align: center; margin-top: 48px;">
+          <a href="contact.html" class="btn-primary">
+            <span>Mulai Diskusi Proyek Baru</span>
+            <svg class="four-star-icon" viewBox="0 0 24 24">
+              <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
+            </svg>
+          </a>
+          <div style="margin-top: 24px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+            <a href="mailto:sitiaisyah0711415@gmail.com" class="btn-pill-pastel">✉ sitiaisyah0711415@gmail.com</a>
+            <a href="https://instagram.com/aisy.cca7" target="_blank" rel="noreferrer" class="btn-pill-pastel">📸 @aisy.cca7</a>
+            <a href="https://github.com/Miyuuuw" target="_blank" rel="noreferrer" class="btn-pill-pastel">💻 @Miyuuuw</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <a href="index.html" class="brand-logo">
-          <svg class="logo-icon" viewBox="0 0 100 100" width="28" height="28">
-            <circle cx="50" cy="50" r="42" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="4"/>
-            <g transform="translate(50,50)">
-              <ellipse cx="0" cy="-22" rx="11" ry="16" fill="#7DD3FC" />
-              <ellipse cx="21" cy="-7" rx="11" ry="16" fill="#7DD3FC" transform="rotate(72 21 -7)" />
-              <ellipse cx="13" cy="18" rx="11" ry="16" fill="#7DD3FC" transform="rotate(144 13 18)" />
-              <ellipse cx="-13" cy="18" rx="11" ry="16" fill="#7DD3FC" transform="rotate(216 -13 18)" />
-              <ellipse cx="-21" cy="-7" rx="11" ry="16" fill="#7DD3FC" transform="rotate(288 -21 -7)" />
-              <circle cx="0" cy="0" r="11" fill="#FFFFFF"/>
-              <circle cx="0" cy="0" r="4" fill="#0284C7"/>
-            </g>
-          </svg>
-          <span>SITI <span class="highlight">AISYAH</span></span>
-        </a>
-
-        <div class="footer-nav">
-          <a href="index.html" class="footer-link">Home</a>
-          <a href="projects.html" class="footer-link">Projects</a>
-          <a href="about.html" class="footer-link">About</a>
-          <a href="contact.html" class="footer-link">Contact</a>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© 2026 SITI AISYAH. Mahasiswa Sistem Informasi Universitas Tanjungpura.</p>
-        <span class="footer-nemophila-badge">
-          <span>AD ASTRA ABYSSOSQUE!</span>
-        </span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Modal Component for Project Quick View -->
-  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-content-card">
+  <!-- Project Modal View -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
       <button class="modal-close-btn" aria-label="Tutup Detail Proyek">✕</button>
       <img src="assets/images/project-mobile.jpg" alt="Preview Proyek" class="modal-hero-img">
       <div class="modal-body">
-        <span class="modal-badge">UI/UX RESEARCH</span>
+        <span class="star-badge modal-badge">UI/UX RESEARCH</span>
         <h2 id="modalTitle" class="modal-title">STUDI KASUS PROYEK</h2>
-        <p class="modal-desc">Eksplorasi analisis kebutuhan sistem dan riset pengalaman pengguna oleh Siti Aisyah.</p>
+        <p class="modal-desc">Deskripsi detail studi kasus perancangan antarmuka dan riset pengguna oleh Siti Aisyah.</p>
 
-        <div class="modal-details-grid">
-          <div class="modal-detail-item">
+        <div class="modal-meta-grid">
+          <div class="modal-meta-item">
             <h5>Peran / Role</h5>
             <p class="modal-role">UI/UX Researcher &amp; Systems Analyst</p>
           </div>
-          <div class="modal-detail-item">
+          <div class="modal-meta-item">
             <h5>Tools &amp; Stack</h5>
-            <p class="modal-tech">Canva, Draw.io, BPMN &amp; ERD</p>
+            <p class="modal-tech">Draw.io, BPMN &amp; ERD</p>
           </div>
-          <div class="modal-detail-item">
-            <h5>Institusi / Konteks</h5>
+          <div class="modal-meta-item">
+            <h5>Konteks Proyek</h5>
             <p class="modal-semester">S1 Sistem Informasi UNTAN '26</p>
           </div>
         </div>
 
-        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="contact.html" class="btn-primary" style="padding: 10px 20px; font-size: 0.85rem;">
-            <span>Diskusikan Proyek Ini</span>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="contact.html" class="btn-primary" style="padding: 10px 22px; font-size: 0.85rem;">
+            <span>Diskusikan Proyek Ini ✦</span>
           </a>
-          <button class="btn-secondary modal-close-btn-bottom" onclick="document.getElementById('projectModal').classList.remove('active'); document.body.style.overflow='';" style="padding: 10px 20px; font-size: 0.85rem;">
-            <span>Tutup Jendela</span>
-          </button>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-star-wrapper" style="width: 28px; height: 28px;">
+            <svg class="four-star-icon" style="width: 14px; height: 14px;" viewBox="0 0 24 24">
+              <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
+            </svg>
+          </div>
+          <span>SITI <span class="brand-highlight">AISYAH</span></span>
+        </a>
+
+        <div class="footer-nav">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About Me</a>
+          <a href="projects.html" class="footer-link">Proyek</a>
+          <a href="blog.html" class="footer-link">Catatan PARTISI</a>
+          <a href="contact.html" class="footer-link">Kontak</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 SITI AISYAH. Mahasiswa S1 Sistem Informasi Universitas Tanjungpura (UNTAN).</p>
+        <span class="footer-badge-tag">
+          <svg class="four-star-icon gold" style="width: 12px; height: 12px;" viewBox="0 0 24 24">
+            <path d="M12 0C12 7.18 16.82 12 24 12C16.82 12 12 16.82 12 24C12 16.82 7.18 12 0 12C7.18 12 12 7.18 12 0Z" />
+          </svg>
+          <span>AD ASTRA ABYSSOSQUE ✦</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Pixel Cat Companion Widget -->
+  <div class="pixel-cat-companion" id="pixelCatCompanion">
+    <div class="cat-bubble">Meow! Proyek mana yang kamu suka? 🐾✦</div>
+    <div class="cat-avatar-btn" role="button" aria-label="Sapa Kucing Pixel Aisyah">
+      <img src="assets/images/pixel-cat.svg" alt="Kucing Pixel">
+      <span class="cat-online-dot"></span>
+    </div>
+  </div>
+
   <script src="js/main.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48" shape-rendering="crispEdges">
+  <!-- Cute Pixel Cat in Pastel Purple Theme -->
+  <!-- Ears -->
+  <rect x="4" y="2" width="4" height="2" fill="#362649"/>
+  <rect x="16" y="2" width="4" height="2" fill="#362649"/>
+  <rect x="2" y="4" width="2" height="4" fill="#362649"/>
+  <rect x="4" y="4" width="4" height="4" fill="#ffb4cc"/>
+  <rect x="8" y="4" width="2" height="4" fill="#362649"/>
+  <rect x="14" y="4" width="2" height="4" fill="#362649"/>
+  <rect x="16" y="4" width="4" height="4" fill="#ffb4cc"/>
+  <rect x="20" y="4" width="2" height="4" fill="#362649"/>
+  <rect x="10" y="6" width="4" height="2" fill="#362649"/>
+
+  <!-- Head Base -->
+  <rect x="2" y="8" width="20" height="8" fill="#d2cae6"/>
+  <rect x="0" y="8" width="2" height="8" fill="#362649"/>
+  <rect x="22" y="8" width="2" height="8" fill="#362649"/>
+  <!-- Forehead Pattern -->
+  <rect x="10" y="8" width="4" height="3" fill="#9f8dbf"/>
+
+  <!-- Big Sparkling Eyes -->
+  <rect x="4" y="10" width="4" height="4" fill="#251638"/>
+  <rect x="4" y="10" width="2" height="2" fill="#ffffff"/>
+  <rect x="16" y="10" width="4" height="4" fill="#251638"/>
+  <rect x="16" y="10" width="2" height="2" fill="#ffffff"/>
+
+  <!-- Cheeks Blush -->
+  <rect x="2" y="13" width="3" height="2" fill="#f8b6ce"/>
+  <rect x="19" y="13" width="3" height="2" fill="#f8b6ce"/>
+
+  <!-- Snout / Nose -->
+  <rect x="11" y="12" width="2" height="2" fill="#ff8aa8"/>
+  <rect x="10" y="14" width="4" height="1" fill="#362649"/>
+
+  <!-- Whiskers -->
+  <rect x="0" y="12" width="2" height="1" fill="#362649"/>
+  <rect x="0" y="14" width="2" height="1" fill="#362649"/>
+  <rect x="22" y="12" width="2" height="1" fill="#362649"/>
+  <rect x="22" y="14" width="2" height="1" fill="#362649"/>
+
+  <!-- Body -->
+  <rect x="4" y="16" width="16" height="6" fill="#f5f0fb"/>
+  <rect x="2" y="16" width="2" height="6" fill="#362649"/>
+  <rect x="20" y="16" width="2" height="6" fill="#362649"/>
+  
+  <!-- Purple Cape/Pattern on Back -->
+  <rect x="4" y="16" width="3" height="4" fill="#d2cae6"/>
+  <rect x="17" y="16" width="3" height="4" fill="#d2cae6"/>
+
+  <!-- Paws -->
+  <rect x="6" y="21" width="3" height="2" fill="#ffffff"/>
+  <rect x="15" y="21" width="3" height="2" fill="#ffffff"/>
+  <rect x="4" y="22" width="16" height="2" fill="#362649"/>
+
+  <!-- Tail -->
+  <rect x="20" y="18" width="3" height="2" fill="#d2cae6"/>
+  <rect x="22" y="16" width="2" height="3" fill="#d2cae6"/>
+  <rect x="21" y="14" width="2" height="2" fill="#9f8dbf"/>
+</svg>

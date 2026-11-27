@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48" shape-rendering="crispEdges">
+  <!-- Cute Sleeping Pixel Cat with Zzz -->
+  <rect x="4" y="6" width="4" height="2" fill="#362649"/>
+  <rect x="16" y="6" width="4" height="2" fill="#362649"/>
+  <rect x="2" y="8" width="2" height="4" fill="#362649"/>
+  <rect x="4" y="8" width="4" height="3" fill="#ffb4cc"/>
+  <rect x="16" y="8" width="4" height="3" fill="#ffb4cc"/>
+  <rect x="20" y="8" width="2" height="4" fill="#362649"/>
+  
+  <!-- Head Sleeping -->
+  <rect x="2" y="11" width="20" height="6" fill="#d2cae6"/>
+  <rect x="0" y="11" width="2" height="6" fill="#362649"/>
+  <rect x="22" y="11" width="2" height="6" fill="#362649"/>
+
+  <!-- Closed Smiling Eyes ^ ^ -->
+  <rect x="5" y="13" width="3" height="1" fill="#362649"/>
+  <rect x="4" y="14" width="1" height="1" fill="#362649"/>
+  <rect x="8" y="14" width="1" height="1" fill="#362649"/>
+
+  <rect x="16" y="13" width="3" height="1" fill="#362649"/>
+  <rect x="15" y="14" width="1" height="1" fill="#362649"/>
+  <rect x="19" y="14" width="1" height="1" fill="#362649"/>
+
+  <!-- Pink Blush -->
+  <rect x="3" y="15" width="2" height="1" fill="#f8b6ce"/>
+  <rect x="19" y="15" width="2" height="1" fill="#f8b6ce"/>
+
+  <!-- Snout -->
+  <rect x="11" y="14" width="2" height="1" fill="#ff8aa8"/>
+  <rect x="11" y="15" width="2" height="1" fill="#362649"/>
+
+  <!-- Body Curled Up -->
+  <rect x="2" y="17" width="20" height="5" fill="#f5f0fb"/>
+  <rect x="0" y="17" width="2" height="5" fill="#362649"/>
+  <rect x="22" y="17" width="2" height="5" fill="#362649"/>
+  <rect x="2" y="22" width="20" height="2" fill="#362649"/>
+
+  <!-- Tail wrapped around -->
+  <rect x="18" y="19" width="4" height="2" fill="#d2cae6"/>
+
+  <!-- Floating Zzz -->
+  <rect x="17" y="1" width="4" height="1" fill="#9f8dbf"/>
+  <rect x="19" y="2" width="1" height="1" fill="#9f8dbf"/>
+  <rect x="18" y="3" width="1" height="1" fill="#9f8dbf"/>
+  <rect x="17" y="4" width="4" height="1" fill="#9f8dbf"/>
+</svg>
